@@ -26,7 +26,7 @@
     },
     "gear-builder": {
       "category": "analysis",
-      "image": "flywheel/babyseg:0.0.1",
+      "image": "flywheel/babyseg:0.0.1"
     },
     "kcl-app-binary": "run.py",
     "kcl-app-modalities": [
@@ -50,13 +50,13 @@
   "environment": {
     "CONDA_DIR": "/opt/conda",
     "FLYWHEEL": "/flywheel/v0",
-    "GPG_KEY": "E3FF2839C048B25C084DEBE9B26995E310250568",
+    "GPG_KEY": "A035C8C19219BA821ECEA86B64E628F8D684696D",
     "LANG": "C.UTF-8",
-    "PATH": "/opt/conda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+    "PATH": "/opt/conda/bin:/babyseg:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
     "PYTHON_GET_PIP_SHA256": "fa6f3fb93cce234cd4e8dd2beb54a51ab9c247653b52855a48dd44e6b21ff28b",
     "PYTHON_GET_PIP_URL": "https://github.com/pypa/get-pip/raw/c20b0cfd643cd4a19246ccf204e2997af70f6b21/public/get-pip.py",
     "PYTHON_PIP_VERSION": "21.2.3",
-    "PYTHON_VERSION": "3.8.11",
+    "PYTHON_VERSION": "3.11.14",
     "FREESURFER": "/usr/local/freesurfer",
     "FREESURFER_HOME": "/usr/local/freesurfer/8.1.0",
     "container": "oci",
@@ -79,7 +79,10 @@
     "MNI_DATAPATH": "/usr/local/freesurfer/mni/data",
     "FSLDIR": "/opt/conda",
     "PYTHONPATH": "/flywheel/v0:",
-    "FSL_CONDA_CHANNEL": "https://fsl.fmrib.ox.ac.uk/fsldownloads/fslconda/public"
+    "FSL_CONDA_CHANNEL": "https://fsl.fmrib.ox.ac.uk/fsldownloads/fslconda/public",
+    "BABYSEG_HOME": "/babyseg",
+    "PYTHON_SHA256": "8d3ed8ec5c88c1c95f5e558612a725450d2452813ddad5e58fdb1a53b1209b78",
+    "PYTHONUSERBASE": "/babyseg/env"
   },
   "inputs": {
     "api-key": {
