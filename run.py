@@ -1,9 +1,10 @@
-#!/usr/bin/env python3
+#!/usr/local/bin/python3.11
 import os
 import json
 import subprocess
 import pathlib
 import babyseg
+import katy
 import logging
 import traceback
 
@@ -29,6 +30,7 @@ def main():
     if not images:
         raise RuntimeError("No NIfTI images found in /flywheel/v0/input")
 
+    print(f"Found {images} input images.")
     # ------------------------------------------------------------------
     # 3. Prepare BabySeg arguments
     # ------------------------------------------------------------------
@@ -40,7 +42,9 @@ def main():
         "images": images,
         "out_seg": out_seg,
         "out_prob": out_prob, 
-        "out_lead": out_lead
+        "out_lead": out_lead,
+        "config": "/babyseg/config/babyseg.v1.json",
+        "checkpoint": "/babyseg/checkpoints/babyseg.v1.pt"
     }
 
         # "config": config.get("config_json"),

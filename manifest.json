@@ -1,7 +1,7 @@
 {
   "author": "Niall Bourke",
   "cite": "",
-  "command": "python3 /flywheel/v0/run.py",
+  "command": "bash /flywheel/v0/start.sh",
   "config": {},
   "custom": {
     "analysis-level": "participant",
@@ -26,7 +26,7 @@
     },
     "gear-builder": {
       "category": "analysis",
-      "image": "flywheel/babyseg:0.0.1"
+      "image": "flywheel/babyseg:0.0.4"
     },
     "kcl-app-binary": "run.py",
     "kcl-app-modalities": [
@@ -101,5 +101,5 @@
   "name": "babyseg",
   "source": "https://hub.docker.com/r/freesurfer/babyseg/",
   "url": "https://github.com/UNITY-Physics/fw-babyseg",
-  "version": "0.0.1"
+  "version": "0.0.4"
 }

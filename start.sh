@@ -21,5 +21,8 @@ if [ -f "${FSLDIR}/etc/fslconf/fsl.sh" ]; then
     source "${FSLDIR}/etc/fslconf/fsl.sh"
 fi
 
+export PYTHONPATH=/babyseg
+/usr/local/bin/python3.11 -c "import babyseg; import katy; print('babyseg load successful')"
+echo "Environment setup complete."
 # Run the gear
-python3 -u /flywheel/v0/run.py
+/usr/local/bin/python3.11 -u /flywheel/v0/run.py

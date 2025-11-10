@@ -55,12 +55,10 @@ RUN /opt/conda/bin/conda install -n base -y -c conda-forge tini && \
 # Define FSLDIR so tools know where to find FSL binaries
 ENV FSLDIR=/opt/conda
 
-# Since conda installs a new python, we need to reinstall the python dependencies
-RUN pip3 install flywheel-gear-toolkit && \
-    pip3 install flywheel-sdk && \
-    pip3 install jsonschema && \
-    pip3 install pandas  && \
-    rm -rf /var/lib/apt/lists/* /tmp/* /var/tmp/* 
+RUN /usr/local/bin/python3.11 -m pip install flywheel-gear-toolkit && \
+    /usr/local/bin/python3.11 -m pip install flywheel-sdk && \
+    /usr/local/bin/python3.11 -m pip install jsonschema && \
+    /usr/local/bin/python3.11 -m pip install pandas
 
 # Configure entrypoint
 RUN bash -c 'chmod +rx $FLYWHEEL/run.py' && \
@@ -68,4 +66,4 @@ RUN bash -c 'chmod +rx $FLYWHEEL/run.py' && \
     bash -c 'chmod +rx $FLYWHEEL/app/' && \
     bash -c 'chmod +rx ${FLYWHEEL}/app/main.sh'
 
-ENTRYPOINT ["python3", "/flywheel/v0/run.py"] 
+ENTRYPOINT ["bash", "/flywheel/v0/start.sh"] 

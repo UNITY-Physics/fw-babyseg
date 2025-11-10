@@ -1,8 +1,8 @@
 #!/usr/bin/env bash 
 
-GEAR=fw-infant-freesurfer
-IMAGE=flywheel/infant-freesurfer:1.0.6
-LOG=infant-freesurfer-1.0.6-68e3eb9b3d44fcf419984fca
+GEAR=fw-babyseg
+IMAGE=flywheel/babyseg:0.0.3
+LOG=babyseg-0.0.3-69110b6ea0c6159d06702a01
 user=/Users/nbourke/GD/atom/
 
 # Command:
